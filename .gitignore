@@ -12,3 +12,6 @@ dist/
 
 # Puppeteer user data (contains sensitive browser data)
 puppeteer-user-data/
+
+# Debug logs
+shufersal-mcp-debug.log
