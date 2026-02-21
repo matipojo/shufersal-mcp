@@ -2,6 +2,10 @@
 
 A Model Context Protocol server that provides automated shopping capabilities for the Shufersal website using Puppeteer. This server enables LLMs to interact with Shufersal's online shopping platform, search for products, create shopping lists, and add items to your cart.
 
+<a href="https://glama.ai/mcp/servers/@matipojo/shufersal-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@matipojo/shufersal-mcp/badge" alt="Shufersal Server MCP server" />
+</a>
+
 ## Key Features
 
 - **Product Search**: Search Shufersal's product catalog, logged in user will get personalized results 
