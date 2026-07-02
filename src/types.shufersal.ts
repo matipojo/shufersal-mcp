@@ -26,6 +26,13 @@ export type OrderProductsMap = {
     [key: string]: OrderProduct;
 };
 
+export interface ShufersalProductImage {
+    imageType: string;
+    format: string;
+    url: string;
+    altText?: string | null;
+}
+
 export interface SearchResultItem {
     code: string;
     name: string;
@@ -34,6 +41,7 @@ export interface SearchResultItem {
     unitDescription: string;
     brandName: string;
     secondLevelCategory: string;
+    images?: ShufersalProductImage[];
 }
 
 export interface SearchApiResponse {

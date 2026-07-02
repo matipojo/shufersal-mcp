@@ -73,6 +73,7 @@ export const registerSearchShufersalTool = (server: McpServer) => {
 					unitDescription: item.unitDescription,
 					brandName: item.brandName,
 					secondLevelCategory: item.secondLevelCategory,
+					images: item.images,
 				}));
 
 				return {
